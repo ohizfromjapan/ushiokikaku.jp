@@ -10,7 +10,7 @@ window.SITE_CONFIG = {
     mobileImage: '',
     alt: 'オリジナルウエアを着用したチームの集合写真',
     caption: '',
-    url: 'https://ushio-works.studio.site' // 外部の実績サイトのHTTPS URL
+    url: 'https://online.fliphtml5.com/ushiokikaku/jodw/' // 外部の実績サイトのHTTPS URL
   },
   lineUrl: 'https://lin.ee/QGuuy7H', // 例：LINE公式アカウントで発行した https://lin.ee/... のURL
   contactEmail: 'yamasakioka@gmail.com', // メールソフトで送る場合の宛先
